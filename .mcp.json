@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "novamira-visual-winpro-co": {
+      "command": "npx",
+      "args": ["-y", "novamira-visual-mcp@latest"],
+      "env": {
+        "NOVAMIRA_VISUAL_WORKSPACE_URL": "https://winpro.com.sg/wp-admin/admin-post.php?action=novamira-visual"
+      }
+    }
+  }
+}
