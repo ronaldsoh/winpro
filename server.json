@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "sg.com.winpro/cybersecurity-public-data",
+  "title": "Win-Pro Cybersecurity Public Data",
+  "description": "Read-only saved cybersecurity reporting, incident briefings and ransomware claims.",
+  "version": "1.1.0",
+  "websiteUrl": "https://winpro.com.sg/mcp/",
+  "repository": { "url": "https://github.com/ronaldsoh/winpro", "source": "github" },
+  "icons": [{ "src": "https://winpro.com.sg/wp-content/uploads/2023/11/Win-Pro-Logo-with-6-Competencies-1000x500-1-150x150.png", "mimeType": "image/png" }],
+  "remotes": [{ "type": "streamable-http", "url": "https://winpro.com.sg/cybersecurity-api/archive/mcp" }]
+}
