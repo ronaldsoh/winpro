@@ -4,6 +4,10 @@
     "winpro-cybersecurity": {
       "type": "streamable-http",
       "url": "https://winpro.com.sg/cybersecurity-api/archive/mcp"
+    },
+    "winpro-documentation": {
+      "type": "streamable-http",
+      "url": "https://winpro.com.sg/cybersecurity-api/documentation/mcp"
     }
   }
 }

@@ -1,16 +1,42 @@
 {
   "name": "winpro-cybersecurity-client",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read-only JavaScript SDK and CLI for Win-Pro public cybersecurity API and MCP data.",
   "type": "module",
   "exports": "./sdk.mjs",
-  "bin": { "winpro-cyber": "./bin/winpro-cyber.mjs" },
-  "engines": { "node": ">=22" },
-  "scripts": { "test": "node --test test/*.test.mjs" },
-  "files": ["sdk.mjs", "bin", "README.md", "LICENSE", "AGENTS.md", "skills", "plugin.json", "mcp.json", "server.json"],
+  "bin": {
+    "winpro-cyber": "./bin/winpro-cyber.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "files": [
+    "sdk.mjs",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "AGENTS.md",
+    "skills",
+    "plugin.json",
+    "mcp.json",
+    "server.json",
+    "server-documentation.json"
+  ],
   "homepage": "https://winpro.com.sg/developers/client/",
-  "repository": { "type": "git", "url": "https://github.com/ronaldsoh/winpro.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ronaldsoh/winpro.git"
+  },
   "author": "Win-Pro Consultancy Pte Ltd",
   "license": "MIT",
-  "keywords": ["cybersecurity", "winpro", "mcp", "api", "read-only"]
+  "keywords": [
+    "cybersecurity",
+    "winpro",
+    "mcp",
+    "api",
+    "read-only"
+  ]
 }

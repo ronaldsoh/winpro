@@ -2,11 +2,19 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "winpro-cybersecurity",
   "displayName": "Win-Pro Cybersecurity Public Data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read saved source-linked cybersecurity reporting and review incident-source limitations.",
-  "author": { "name": "Win-Pro Consultancy Pte Ltd", "url": "https://winpro.com.sg/" },
+  "author": {
+    "name": "Win-Pro Consultancy Pte Ltd",
+    "url": "https://winpro.com.sg/"
+  },
   "homepage": "https://winpro.com.sg/developers/skills/",
   "repository": "https://github.com/ronaldsoh/winpro",
   "license": "MIT",
-  "keywords": ["cybersecurity", "incident-reporting", "read-only", "winpro"]
+  "keywords": [
+    "cybersecurity",
+    "incident-reporting",
+    "read-only",
+    "winpro"
+  ]
 }

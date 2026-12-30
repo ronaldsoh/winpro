@@ -82,3 +82,13 @@ Run `npm test`. Tests use a mock Fetch function and make no provider calls. The 
 Business enquiries: [Contact Win-Pro](https://winpro.com.sg/contact-us/). Service pricing, scope, response times and SLAs require confirmation; this package provides no commercial SLA or security guarantee.
 
 MIT applies to the new public integration code and skills in this package; publisher reporting remains owned by its respective source.
+
+## Additional public interfaces
+
+The companion documentation MCP at `https://winpro.com.sg/cybersecurity-api/documentation/mcp` has two focused tools: `search_docs` and `fetch_doc`. The portable mcp.json includes both the saved-data and documentation services.
+
+A read-only NLWeb v0.55 `POST https://winpro.com.sg/ask` accepts `query.text` and optional `query.country`. It returns bounded source-linked keyword results; `prefer.streaming=true` requests SSE start/result/complete events. This is retrieval over cached records and official guides, with no language model or generated security advice. Public lookup is limited to 60 origin requests/minute per network address.
+
+The A2A v0.3.0 card at `https://winpro.com.sg/.well-known/agent-card.json` describes the same lookup backend. Its synchronous JSON-RPC `message/send` returns an agent Message with data and citations. It does not create tasks, retain conversation memory, receive files, access private systems or perform transactions. Default scope is Singapore unless a recognised country name or explicit supported country filter is given.
+
+See https://winpro.com.sg/developers/interfaces/ for limits, examples and current capabilities.

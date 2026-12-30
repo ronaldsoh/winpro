@@ -19,7 +19,7 @@ export class WinProClient {
   async #request(path, options = {}) {
     const response = await this.#fetch(new URL(path, ORIGIN), {
       ...options, signal: AbortSignal.timeout(20000),
-      headers: { Accept: 'application/json, text/event-stream', 'User-Agent': 'WinPro-Cybersecurity-Client/1.0.0 (+https://winpro.com.sg/developers/client/)', ...(options.body ? { 'Content-Type': 'application/json' } : {}) }
+      headers: { Accept: 'application/json, text/event-stream', 'User-Agent': 'WinPro-Cybersecurity-Client/1.1.0 (+https://winpro.com.sg/developers/client/)', ...(options.body ? { 'Content-Type': 'application/json' } : {}) }
     });
     if (response.status === 202 || response.status === 204) return null;
     let body;
@@ -59,7 +59,7 @@ export class WinProClient {
   }
   async #tool(name, args) {
     if (!this.#ready) this.#ready = (async () => {
-      await this.#rpc('initialize', { protocolVersion: '2025-11-25', capabilities: {}, clientInfo: { name: 'winpro-cybersecurity-client', version: '1.0.0' } });
+      await this.#rpc('initialize', { protocolVersion: '2025-11-25', capabilities: {}, clientInfo: { name: 'winpro-cybersecurity-client', version: '1.1.0' } });
       await this.#request('/cybersecurity-api/archive/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized', params: {} }) });
     })().catch(error => { this.#ready = null; throw error; });
     await this.#ready;
