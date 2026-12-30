@@ -5,13 +5,14 @@
   "type": "module",
   "exports": "./sdk.mjs",
   "bin": {
-    "winpro-cyber": "./bin/winpro-cyber.mjs"
+    "winpro-cyber": "bin/winpro-cyber.mjs"
   },
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
   },
   "files": [
     "sdk.mjs",
@@ -25,10 +26,10 @@
     "server.json",
     "server-documentation.json"
   ],
-  "homepage": "https://winpro.com.sg/developers/client/",
+  "homepage": "https://winpro.com.sg/sdk/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ronaldsoh/winpro.git"
+    "url": "git+https://github.com/ronaldsoh/winpro.git"
   },
   "author": "Win-Pro Consultancy Pte Ltd",
   "license": "MIT",
@@ -37,6 +38,16 @@
     "winpro",
     "mcp",
     "api",
-    "read-only"
-  ]
+    "read-only",
+    "sdk",
+    "singapore",
+    "malaysia"
+  ],
+  "bugs": {
+    "url": "https://github.com/ronaldsoh/winpro/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }
