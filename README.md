@@ -3,6 +3,8 @@
 Official read-only JavaScript SDK, CLI, agent skills and remote MCP configuration for the [Win-Pro cybersecurity dashboard](https://winpro.com.sg/data-breaches-cybersecurity-news/).
 
 - [API and developer documentation](https://winpro.com.sg/developers/)
+- [Win-Pro JavaScript API SDK](https://winpro.com.sg/sdk/)
+- [Win-Pro Cybersecurity API CLI](https://winpro.com.sg/cli/)
 - [MCP server connection guide](https://winpro.com.sg/mcp/)
 - [OpenAPI reference](https://winpro.com.sg/cybersecurity-api/archive/openapi.json)
 - [Versioning and deprecation policy](https://winpro.com.sg/developers/api-lifecycle/)
@@ -65,11 +67,13 @@ All tools declare typed input/output schemas and read-only annotations. They ret
 
 ## Agent skills and plugin
 
-This repository follows the [Agent Plugins 1.1.0 format](https://agent-plugins.org/specification): root `plugin.json`, `mcp.json`, and two focused `skills/*/SKILL.md` directories. Install with your agent client's supported plugin/skill flow. For clients supporting the skills CLI:
+This repository follows the [Agent Plugins 1.1.0 format](https://agent-plugins.org/specification): root `plugin.json`, `mcp.json`, and four focused `skills/*/SKILL.md` directories. Install with your agent client's supported plugin/skill flow. For clients supporting the skills CLI:
 
 ```sh
 npx skills add ronaldsoh/winpro
 ```
+
+Capability areas: [cybersecurity research](skills/winpro-cybersecurity-research/SKILL.md), [incident source review](skills/winpro-incident-source-review/SKILL.md), [API integration](skills/winpro-api-integration/SKILL.md), and [MCP setup](skills/winpro-mcp-setup/SKILL.md).
 
 External directory indexing and app-store approval are controlled by those directories; these files do not claim an approved ChatGPT app or skills.sh listing.
 
